@@ -10,13 +10,11 @@ public class AccountPage extends BasePage {
 
     public static final String ACCOUNT_URL = "https://askomdch.com/account/";
 
-    // ===== Login =====
     private final By loginForm = By.cssSelector("form.login, form.woocommerce-form-login");
     private final By loginUsername = By.id("username");
     private final By loginPassword = By.id("password");
     private final By loginButton = By.cssSelector("button[name='login']");
 
-    // ===== Register =====
     private final By registerForm = By.cssSelector("form.register, form.woocommerce-form-register");
     private final By regUsername = By.id("reg_username");
     private final By regEmail = By.id("reg_email");
